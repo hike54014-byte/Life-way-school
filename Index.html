@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Life Way School, Visakhapatnam</title>
+<meta name="description" content="Life Way School, Nadupuru, Visakhapatnam. English medium education from Nursery to Class 10.">
+<style>
+:root{color-scheme:light;--navy:#08352c;--head:#0b4437;--gold:#d4af6a;--bg:#fcfbf8;--light:#eef3f0;--warm:#f5efe2;--card:#fff;--ink:#1d2b27;--muted:#56665f;--line:#d9e0da}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--head:#e6c98e;--bg:#0c1714;--light:#11211c;--warm:#1a1f18;--card:#172a24;--ink:#e8ede9;--muted:#a9b8b1;--line:#2f4a40}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Verdana,Geneva,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.2;color:var(--head)}
+a{color:var(--head)}
+header{background:var(--navy);color:#fff;padding:14px 6%;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+header b{font:700 21px Georgia,serif}
+header small{display:block;color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;gap:18px}
+nav a{color:#fff;text-decoration:none;font-size:14px}
+.hero{background:radial-gradient(ellipse at 75% 20%,#14604d,var(--navy) 65%,#041f19);color:#fff;padding:72px 7%;border-bottom:8px solid var(--gold);display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between}
+h1{color:#fff;font-size:clamp(36px,8vw,60px);margin:0 0 16px;max-width:14ch}
+.btn{display:inline-block;background:var(--gold);color:#08261f;padding:12px 20px;border-radius:7px;text-decoration:none;font-weight:bold;margin:8px 8px 0 0}
+.outline{background:none;border:1px solid #fff;color:#fff}
+section{padding:52px 7%}
+h2{font-size:30px;margin:0 0 16px}
+.alt{background:var(--light)}
+.warm{background:var(--warm)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.box h3{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:var(--card);border:1px solid var(--gold);padding:8px 16px;border-radius:30px}
+.photo{height:180px;border:2px dashed var(--line);border-radius:10px;display:grid;place-items:center;color:var(--muted)}
+footer{background:var(--navy);color:#fff;padding:28px 7%;text-align:center}
+.book{width:220px;height:150px;position:relative;perspective:800px;margin:auto}
+.book i{position:absolute;top:0;left:50%;width:50%;height:100%;background:#fffdf5;border:3px solid var(--gold);border-radius:0 8px 8px 0;transform-origin:left}
+.book i:first-child{transform:rotateY(180deg)}
+.shelf{display:flex;align-items:flex-end;justify-content:center;gap:6px;height:180px;border-bottom:10px solid #9a6a3a;margin-top:24px;overflow:hidden}
+.shelf span{width:9%;max-width:42px;height:var(--h);background:var(--c);border-radius:4px 4px 0 0;border-top:12px solid var(--gold);transform-origin:bottom}
+@media(prefers-reduced-motion:no-preference){
+.hero>div:first-child>*{animation:rise .7s both}
+.hero h1{animation-delay:.1s!important}
+.hero p{animation-delay:.25s!important}
+.hero a{animation-delay:.4s!important}
+.book i:nth-child(n+3){animation:flip 3.6s ease-in-out infinite}
+.book i:nth-child(4){animation-delay:.3s}
+.book i:nth-child(5){animation-delay:.6s}
+.js .shelf span{transform:translateY(110%)}
+.js .shelf.in span{animation:pop .8s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--n)*90ms)}
+}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+@keyframes flip{0%,10%{transform:rotateY(0)}60%,100%{transform:rotateY(-180deg)}}
+@keyframes pop{0%{transform:translateY(110%) scaleY(1.2)}70%{transform:translateY(0) scaleY(.9)}100%{transform:none}}
+</style>
+</head>
+<body>
+<header>
+<div><b>📖 Life Way School</b><small>Nadupuru, Visakhapatnam</small></div>
+<nav><a href="#about">About</a><a href="#academics">Academics</a><a href="#library">Library</a><a href="#gallery">Gallery</a><a href="#contact">Admissions and contact</a></nav>
+</header>
+<main>
+<section class="hero">
+<div>
+<h1>A brighter future begins here.</h1>
+<p>English medium education from Nursery to Class 10. Learning today, leading tomorrow.</p>
+<a class="btn" href="#contact">Enquire about admission</a><a class="btn outline" href="#about">About our school</a>
+</div>
+<div class="book" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+<section id="about" class="alt">
+<h2>Welcome to Life Way School</h2>
+<p>A place where children learn, grow in confidence and build a strong foundation for the future.</p>
+<div class="grid">
+<div class="box"><h3>📚 Learning</h3>Encouraging curiosity and a love of learning.</div>
+<div class="box"><h3>🌱 Development</h3>Supporting children’s personal and academic growth.</div>
+<div class="box"><h3>🏆 Achievement</h3>Helping every learner work towards their potential.</div>
+</div>
+</section>
+<section id="academics" class="warm">
+<h2>Our classes</h2>
+<div class="chips"><span>Nursery</span><span>LKG</span><span>UKG</span><span>Classes 1–5</span><span>Classes 6–8</span><span>Classes 9–10</span></div>
+</section>
+<section id="library">
+<h2>Our library</h2>
+<p>Every book opens a new door. We encourage children to read, wonder and discover.</p>
+<div class="shelf" aria-hidden="true"><span style="--n:0;--h:120px;--c:#14604d"></span><span style="--n:1;--h:150px;--c:#6d1f35"></span><span style="--n:2;--h:105px;--c:#1f3a5f"></span><span style="--n:3;--h:160px;--c:#0b4437"></span><span style="--n:4;--h:130px;--c:#4b2a52"></span><span style="--n:5;--h:145px;--c:#8a5a24"></span><span style="--n:6;--h:115px;--c:#6d1f35"></span><span style="--n:7;--h:155px;--c:#14604d"></span></div>
+</section>
+<section id="gallery" class="warm">
+<h2>School gallery</h2>
+<div class="grid"><div class="photo">Classroom photo coming soon</div><div class="photo">Activities photo coming soon</div><div class="photo">Campus photo coming soon</div></div>
+</section>
+<section id="contact" class="alt">
+<h2>Admissions and contact</h2>
+<div class="grid">
+<div class="box"><h3>School address</h3>
+<p>20-27-5/2, Nadupuru, Pedagantyada, Gajuwaka, Visakhapatnam, Andhra Pradesh – 530044</p>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps?q=17.6684075,83.1972739">Open in Google Maps</a></div>
+<div class="box"><h3>Admission enquiry</h3>
+<p>Contact us directly for admission information.</p>
+<a class="btn" target="_blank" rel="noopener" href="https://wa.me/918099446006?text=Hello%20Life%20Way%20School.%20I%20would%20like%20admission%20information.">Enquire on WhatsApp</a>
+<p>Phone: <a href="tel:+918099446006">8099446006</a></p></div>
+</div>
+</section>
+</main>
+<footer>Life Way School, Nadupuru, Visakhapatnam – 530044<br>© <span id="year">2026</span> Life Way School</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+if('IntersectionObserver' in window){
+document.documentElement.classList.add('js');
+const s=document.querySelector('.shelf');
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){s.classList.add('in');o.disconnect()}},{threshold:.4}).observe(s);
+}
+</script>
+</body>
+</html>
